@@ -1,0 +1,1 @@
+I designed and graded assignments that connected networking theory with practical work. Exercises covered protocols such as TCP/IP, HTTP, and DNS. I gave feedback on student implementations and helped students reason through socket programming and protocol behavior.

@@ -39,4 +39,10 @@ class PortfolioBuildTest(unittest.TestCase):
             blog = (output / "blog/index.html").read_text(encoding="utf-8")
             self.assertIn('src="/blog/notebook-example/cover.jpg"', blog)
             self.assertTrue((output / "blog/feed.xml").is_file())
+            education = (output / "education/index.html").read_text(encoding="utf-8")
+            self.assertEqual(education.count('class="teaching-row"'), 6)
+            self.assertIn('href="https://github.com/mamadmr/Cloud-Assignment"', education)
+            for slug in ("publishing-notes", "notebook-example"):
+                post = (output / "blog" / slug / "index.html").read_text(encoding="utf-8")
+                self.assertIn(f"https://hits.sh/mamadmr.github.io/blog/{slug}.svg", post)
             self.assertNotIn('aria-label="Tags"', blog)

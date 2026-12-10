@@ -1,0 +1,1 @@
+I graded assignments and led supplementary lectures on operating system concepts and systems programming. I used practical exercises to discuss process scheduling, synchronization, virtual memory, and system calls, and gave feedback on student implementations.

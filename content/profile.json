@@ -63,42 +63,42 @@
     }
   ],
   "teaching": [
-    [
-      "Linear Algebra",
-      "Feb 2023 – Sep 2025",
-      "Guided students through linear algebra and its implementation in Python. Designed and graded theory assignments.",
-      "Ramin Javadi and Bijan Taeri"
-    ],
-    [
-      "Cloud Computing",
-      "Feb – Jul 2025",
-      "Designed a hands-on course project using Docker and a microservices architecture.",
-      "Zeinab Zali"
-    ],
-    [
-      "Operating Systems",
-      "Sep 2024 – Jan 2025",
-      "Delivered supplementary lectures on operating system concepts and systems programming. Graded assignments and gave feedback.",
-      "Mohammad Reza Heidarpour"
-    ],
-    [
-      "Algorithm Design and Analysis",
-      "Sep 2023 – Jul 2024",
-      "Helped students implement and debug algorithms, analyze their complexity, and work through challenging assignments.",
-      "Hossein Falsafain and Zeinab Maleki"
-    ],
-    [
-      "Computer Networks",
-      "Jan – Jun 2024",
-      "Designed and evaluated assignments on network protocols and practical implementation.",
-      "Mohammad Reza Heidarpour"
-    ],
-    [
-      "Basic Programming",
-      "Sep 2021 – Apr 2022",
-      "Created practice problems, taught Python and C/C++, and reviewed student code.",
-      "Mohammadali Khosravifard"
-    ]
+    {
+      "course": "Linear Algebra",
+      "dates": "Feb 2023 – Sep 2025",
+      "supervisors": "Ramin Javadi and Bijan Taeri",
+      "slug": "linear-algebra"
+    },
+    {
+      "course": "Cloud Computing",
+      "dates": "Feb – Jul 2025",
+      "supervisors": "Zeinab Zali",
+      "slug": "cloud-computing"
+    },
+    {
+      "course": "Operating Systems",
+      "dates": "Sep 2024 – Jan 2025",
+      "supervisors": "Mohammad Reza Heidarpour",
+      "slug": "operating-systems"
+    },
+    {
+      "course": "Algorithm Design and Analysis",
+      "dates": "Sep 2023 – Jul 2024",
+      "supervisors": "Hossein Falsafain and Zeinab Maleki",
+      "slug": "algorithm-design"
+    },
+    {
+      "course": "Computer Networks",
+      "dates": "Jan – Jun 2024",
+      "supervisors": "Mohammad Reza Heidarpour",
+      "slug": "computer-networks"
+    },
+    {
+      "course": "Basic Programming",
+      "dates": "Sep 2021 – Apr 2022",
+      "supervisors": "Mohammadali Khosravifard",
+      "slug": "basic-programming"
+    }
   ],
   "awards": [
     [

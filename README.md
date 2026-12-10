@@ -38,6 +38,10 @@ Open [localhost:8000](http://localhost:8000/). The builder expects an empty outp
 
 Profile data lives in `content/profile.json`, with the transcript table in `content/transcript.md`. Page layouts are in `templates/` and the stylesheet is in `assets/site.css`.
 
+Each teaching assistantship has a Markdown write-up in `content/teaching/`. The `slug` in `content/profile.json` matches the Markdown filename. Add descriptions, lists, and GitHub links directly in the write-up.
+
+Each published blog post uses [Hits](https://hits.sh/about/) for its own page-view count. The counter starts when the badge is first loaded and uses the post URL as its key.
+
 Add book entries to the `reading` or `read` array in `content/books.json`. Use `title` and `author`, with an optional `url` and `note`.
 
 The blog publishes an [RSS feed](https://mamadmr.github.io/blog/feed.xml) on every deployment. To offer email subscriptions, connect the feed to a service such as [follow.it](https://follow.it/features-and-pricing) and use the subscription link or form provided by that service.

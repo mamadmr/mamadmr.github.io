@@ -1,0 +1,1 @@
+I wrote practice problems, taught Python and C/C++, and reviewed student code. I sequenced the exercises from basic language features to data structures and problem-solving, and helped students find and fix bugs during practice sessions.

@@ -57,6 +57,9 @@ def collect_posts():
 def build(output):
     profile = read_json(ROOT / "content" / "profile.json")
     profile["work"].sort(key=lambda job: job["start"], reverse=True)
+    for role in profile["teaching"]:
+        notes = ROOT / "content" / "teaching" / f"{role['slug']}.md"
+        role["notes"] = Markup(MARKDOWN(notes.read_text(encoding="utf-8")))
     posts = collect_posts()
 
     def render(path, template, title, section, **context):
@@ -122,7 +125,8 @@ def build(output):
         else:
             body = MARKDOWN(source.read_text(encoding="utf-8-sig"))
         render(f"{relative_url}/index.html", "post.html", post["title"], "blog",
-               post=post, body=Markup(body))
+               post=post, body=Markup(body),
+               counter_url=f"https://hits.sh/mamadmr.github.io/{relative_url}.svg")
 
 
 if __name__ == "__main__":

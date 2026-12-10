@@ -1,0 +1,1 @@
+I helped students debug algorithm implementations and analyze their time complexity. In individual debugging and group problem-solving sessions, we worked through graph traversal, shortest paths, dynamic programming, and greedy methods. I also reviewed solutions for correctness and efficiency and helped students devise tests.

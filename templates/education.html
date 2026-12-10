@@ -11,14 +11,20 @@
 </section>
 <section aria-labelledby="teaching-heading">
   <div class="section-heading"><h2 id="teaching-heading">Teaching assistantships</h2></div>
-  <div class="work-grid">
-    {% for course, dates, description, supervisors in profile.teaching %}
-    <article class="card">
-      <p class="meta">{{ dates }}</p><h3>{{ course }}</h3><p>{{ description }}</p>
-      <p class="meta">Supervised by {{ supervisors }}</p>
-    </article>
+  <ul class="teaching-list">
+    {% for role in profile.teaching %}
+    <li class="teaching-row">
+      <header class="teaching-header">
+        <div>
+          <h3>{{ role.course }}</h3>
+          <p class="meta">Supervised by {{ role.supervisors }}</p>
+        </div>
+        <p class="meta">{{ role.dates }}</p>
+      </header>
+      <div class="prose teaching-notes">{{ role.notes }}</div>
+    </li>
     {% endfor %}
-  </div>
+  </ul>
 </section>
 <section class="transcript-section" aria-labelledby="transcript-heading">
   <div class="section-heading"><h2 id="transcript-heading">Transcript</h2></div>
