@@ -44,8 +44,6 @@ Each published blog post uses [Hits](https://hits.sh/about/) for its own page-vi
 
 Add book entries to the `reading` or `read` array in `content/books.json`. Use `title` and `author`, with an optional `url` and `note`.
 
-The blog publishes an [RSS feed](https://mamadmr.github.io/blog/feed.xml) on every deployment. To offer email subscriptions, connect the feed to a service such as [follow.it](https://follow.it/features-and-pricing) and use the subscription link or form provided by that service.
-
 ## GitHub Pages setup
 
 In repository **Settings → Pages**, choose **GitHub Actions** as the publishing source. If the **github-pages** environment restricts deployments by branch, allow `redesign` in **Settings → Environments → github-pages**. The next push to `redesign` builds and deploys the site. [GitHub Pages publishing settings](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).

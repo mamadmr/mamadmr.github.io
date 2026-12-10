@@ -6,29 +6,12 @@
     <h1>Mohamad Mahdi<br>Reisi<span>.</span></h1>
     <p class="intro">I build machine learning systems, from perception models for driver assistance to production inference pipelines. I graduated in Computer Engineering from Isfahan University of Technology.</p>
     <div class="actions">
-      <a class="button" href="mailto:{{ profile.email }}">Email me <span aria-hidden="true">↗</span></a>
+      <a class="button" href="tel:{{ profile.phone }}">{{ profile.phone }}</a>
       <a href="{{ profile.github }}">GitHub <span aria-hidden="true">↗</span></a>
       <a href="{{ profile.linkedin }}">LinkedIn <span aria-hidden="true">↗</span></a>
     </div>
-    <div class="contact">
-      <a href="mailto:{{ profile.email }}">{{ profile.email }}</a>
-      <a href="tel:{{ profile.phone }}">{{ profile.phone }}</a>
-    </div>
   </div>
   <figure class="portrait"><img src="/assets/portrait.jpg" alt="Mohamad Mahdi Reisi"></figure>
-</section>
-<section class="languages" aria-labelledby="language-heading">
-  <div class="section-heading"><h2 id="language-heading">Languages</h2></div>
-  <div class="language-list">
-    <div><h3>English · IELTS {{ profile.ielts.overall }}</h3>
-      <dl class="language-scores">
-        {% for skill, score in profile.ielts.skills.items() %}
-        <div><dt>{{ skill }}</dt><dd>{{ score }}</dd></div>
-        {% endfor %}
-      </dl>
-    </div>
-    <div><h3>Persian</h3><p>Native</p></div>
-  </div>
 </section>
 <section class="home-work" aria-labelledby="work-heading">
   <div class="section-heading">
@@ -51,5 +34,18 @@
 <section class="degree-card">
   <div><p class="eyebrow">2021–2026</p><h2>B.Sc. in Computer Engineering</h2><p>Isfahan University of Technology</p></div>
   <a class="button outline" href="/education/">View education <span aria-hidden="true">→</span></a>
+</section>
+<section class="languages" aria-labelledby="language-heading">
+  <div class="section-heading"><h2 id="language-heading">Languages</h2></div>
+  <div class="language-list">
+    <div><h3>English · IELTS {{ profile.ielts.overall }}</h3>
+      <dl class="language-scores">
+        {% for skill, score in profile.ielts.skills.items() %}
+        <div><dt>{{ skill }}</dt><dd>{{ score }}</dd></div>
+        {% endfor %}
+      </dl>
+    </div>
+    <div><h3>Persian</h3><p>Native</p></div>
+  </div>
 </section>
 {% endblock %}

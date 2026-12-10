@@ -1,13 +1,11 @@
 """Build the portfolio and its read-only posts for GitHub Pages."""
 import argparse
-from datetime import date, datetime, time, timezone
-from email.utils import format_datetime
+from datetime import date
 from itertools import groupby
 import json
 from pathlib import Path
 import re
 from shutil import copy2, copytree
-from xml.etree import ElementTree as ET
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
@@ -86,21 +84,6 @@ def build(output):
         posts, key=lambda post: post["date"].strftime("%B %Y"),
     )]
     render("blog/index.html", "blog.html", "Blog", "blog", archive=archive)
-    rss = ET.Element("rss", version="2.0")
-    channel = ET.SubElement(rss, "channel")
-    ET.SubElement(channel, "title").text = f"{profile['name']} · Blog"
-    ET.SubElement(channel, "link").text = "https://mamadmr.github.io/blog/"
-    ET.SubElement(channel, "description").text = "Technical notes and notebooks."
-    for post in posts:
-        item = ET.SubElement(channel, "item")
-        url = "https://mamadmr.github.io" + post["url"]
-        ET.SubElement(item, "title").text = post["title"]
-        ET.SubElement(item, "link").text = url
-        ET.SubElement(item, "guid").text = url
-        ET.SubElement(item, "description").text = post.get("summary", "")
-        published = datetime.combine(post["date"], time.min, tzinfo=timezone.utc)
-        ET.SubElement(item, "pubDate").text = format_datetime(published, usegmt=True)
-    ET.ElementTree(rss).write(output / "blog" / "feed.xml", encoding="utf-8", xml_declaration=True)
     exporter = HTMLExporter(
         template_name="basic", sanitize_html=True, exclude_input_prompt=True,
         exclude_output_prompt=True,

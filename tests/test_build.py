@@ -4,6 +4,8 @@ import sys
 import tempfile
 import unittest
 
+from check_navigation import check_navigation
+
 
 class PortfolioBuildTest(unittest.TestCase):
     def test_build_publishes_all_pages_and_both_post_formats(self):
@@ -14,6 +16,7 @@ class PortfolioBuildTest(unittest.TestCase):
                 capture_output=True, text=True, encoding="utf-8",
             )
             self.assertEqual(build.returncode, 0, build.stderr)
+            check_navigation(output)
             for page, expected in {
                 "index.html": "Mohaymen ICT",
                 "experience/index.html": "<summary>",
@@ -38,7 +41,9 @@ class PortfolioBuildTest(unittest.TestCase):
             self.assertLess(home.index("Luft &amp; Sons"), home.index("Self-employed"))
             blog = (output / "blog/index.html").read_text(encoding="utf-8")
             self.assertIn('src="/blog/notebook-example/cover.jpg"', blog)
-            self.assertTrue((output / "blog/feed.xml").is_file())
+            self.assertFalse((output / "blog/feed.xml").exists())
+            self.assertNotIn("mailto:", home)
+            self.assertGreater(home.index('id="language-heading"'), home.index('class="degree-card"'))
             education = (output / "education/index.html").read_text(encoding="utf-8")
             self.assertEqual(education.count('class="teaching-row"'), 6)
             self.assertIn('href="https://github.com/mamadmr/Cloud-Assignment"', education)
