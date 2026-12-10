@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-heading"><h1>Experience<span>.</span></h1></header>
+<div class="experience-list">
+  {% for job in profile.work %}
+  <details class="experience-item">
+    <summary>
+      <span class="job-heading"><strong>{{ job.role }}</strong><span>{{ job.organization }}</span></span>
+      <span class="meta">{{ job.dates }}</span>
+    </summary>
+    <div class="experience-body">
+      <ul>{% for detail in job.details %}<li>{{ detail }}</li>{% endfor %}</ul>
+    </div>
+  </details>
+  {% endfor %}
+</div>
+{% endblock %}

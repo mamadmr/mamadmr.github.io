@@ -1,10 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portfolio and technical notes by {{ profile.name }}.">
   <title>{{ title }}{% if section != 'home' %} | {{ profile.name }}{% endif %}</title>
+  <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
@@ -13,10 +14,13 @@
     <div class="shell topbar">
       <a class="brand" href="/">MM<span>R</span></a>
       <nav aria-label="Main navigation">
-        {% for slug, label, href in [('home', 'Home', '/'), ('education', 'Education', '/education/'), ('blog', 'Blog', '/blog/'), ('awards', 'Awards', '/awards/')] %}
+        {% for slug, label, href in [('home', 'Home', '/'), ('education', 'Education', '/education/'), ('experience', 'Experience', '/experience/'), ('blog', 'Blog', '/blog/'), ('awards', 'Awards', '/awards/')] %}
         <a href="{{ href }}"{% if section == slug %} aria-current="{{ 'page' if title == label or slug == 'home' else 'location' }}"{% endif %}>{{ label }}</a>
         {% endfor %}
       </nav>
+      <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="true" hidden>
+        <span aria-hidden="true">◐</span>
+      </button>
     </div>
   </header>
   <main class="shell" id="main">

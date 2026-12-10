@@ -4,36 +4,63 @@
   "github": "https://github.com/mamadmr",
   "linkedin": "https://www.linkedin.com/in/reisi-mhdmdi/",
   "work": [
-    [
-      "MLOps / Model Deployment Engineer",
-      "Mohaymen ICT",
-      "Jun 2026 – Present",
-      "I deploy and serve production AI models, build training-to-deployment pipelines for automatic speech recognition, and develop batch inference on Kubernetes."
-    ],
-    [
-      "Perception Model Engineer",
-      "Software Motion",
-      "Aug 2025 – Present",
-      "I research and implement perception models for advanced driver assistance using ROS 2, C++, and ONNX, and evaluate them on automotive hardware."
-    ],
-    [
-      "VPN Infrastructure Manager",
-      "Self-employed",
-      "Dec 2021 – Jan 2026",
-      "I developed a UDP tunneling protocol and operated network infrastructure supporting up to 500 concurrent devices."
-    ],
-    [
-      "Software Developer",
-      "Luft & Sons",
-      "Mar – Jun 2025",
-      "I built GPS-based perimeter estimation and graph-based drainage layout tools and exposed them through Django REST APIs."
-    ],
-    [
-      "Machine Learning Engineer",
-      "PayamPardaz",
-      "Jul 2024 – Feb 2025",
-      "I built a retrieval-augmented chatbot with LLaMA 3 and Milvus, alongside backend APIs in FastAPI and Flask."
-    ]
+    {
+      "role": "MLOps / Model Deployment Engineer",
+      "organization": "Mohaymen ICT",
+      "start": "2026-06",
+      "dates": "Jun 2026 – Present",
+      "summary": "I deploy and serve production AI models, build training-to-deployment pipelines for automatic speech recognition, and develop batch inference on Kubernetes.",
+      "details": [
+        "Deploy production AI models with Kubernetes, KServe, Triton Inference Server, vLLM, and MLflow.",
+        "Built automated training-to-deployment pipelines for automatic speech recognition models based on Meta SeamlessM4T and NVIDIA NeMo.",
+        "Develop batch inference pipelines for lakehouse datasets and real-time model serving for a social media platform."
+      ]
+    },
+    {
+      "role": "Perception Model Engineer",
+      "organization": "Software Motion",
+      "start": "2025-08",
+      "dates": "Aug 2025 – Present",
+      "summary": "I research and implement perception models for advanced driver assistance using ROS 2, C++, and ONNX, and evaluate them on automotive hardware.",
+      "details": [
+        "Evaluate camera and LiDAR perception methods and compare model architectures on Huawei MDC 610 hardware.",
+        "Implement models including BEVFusion, FCOS3D, DETR, YOLOX, and CondLaneNet in ROS 2, C++, and ONNX pipelines.",
+        "Improved point-cloud clustering for pole detection in noisy port environments and implemented ground and ego-vehicle clearance filtering."
+      ]
+    },
+    {
+      "role": "VPN Infrastructure Manager",
+      "organization": "Self-employed",
+      "start": "2021-12",
+      "dates": "Dec 2021 – Jan 2026",
+      "summary": "I developed a UDP tunneling protocol and operated network infrastructure supporting up to 500 concurrent devices.",
+      "details": [
+        "Developed a UDP tunneling protocol and operated infrastructure supporting up to 500 concurrent devices.",
+        "Maintained routing and proxy services across changing mobile network conditions."
+      ]
+    },
+    {
+      "role": "Software Developer",
+      "organization": "Luft & Sons",
+      "start": "2025-03",
+      "dates": "Mar – Jun 2025",
+      "summary": "I built GPS-based perimeter estimation and graph-based drainage layout tools and exposed them through Django REST APIs.",
+      "details": [
+        "Designed a GPS-based perimeter estimator using a travelling salesperson formulation.",
+        "Built a graph-based tool to automate drainage tile-pipe layouts and made both tools available through Django REST APIs."
+      ]
+    },
+    {
+      "role": "Machine Learning Engineer",
+      "organization": "PayamPardaz",
+      "start": "2024-07",
+      "dates": "Jul 2024 – Feb 2025",
+      "summary": "I built a retrieval-augmented chatbot with LLaMA 3 and Milvus, alongside backend APIs in FastAPI and Flask.",
+      "details": [
+        "Built a retrieval-augmented chatbot that answers questions about company documents using LLaMA 3 and Milvus.",
+        "Implemented document ingestion and indexing, and developed backend APIs in FastAPI and Flask."
+      ]
+    }
   ],
   "teaching": [
     [
@@ -119,5 +146,6 @@
       "1st place",
       "Robotics competition"
     ]
-  ]
+  ],
+  "phone": "+989394042214"
 }

@@ -16,6 +16,7 @@ class PortfolioBuildTest(unittest.TestCase):
             self.assertEqual(build.returncode, 0, build.stderr)
             for page, expected in {
                 "index.html": "Mohaymen ICT",
+                "experience/index.html": "<summary>",
                 "education/index.html": "Teaching assistantships",
                 "education/transcript/index.html": "Differential Equations",
                 "awards/index.html": "Dataweekend Challenge",
@@ -27,3 +28,9 @@ class PortfolioBuildTest(unittest.TestCase):
                     self.assertIn(expected, (output / page).read_text(encoding="utf-8"))
             self.assertTrue((output / "blog/publishing-notes/checklist.txt").is_file())
             self.assertTrue((output / "blog/notebook-example/post.ipynb").is_file())
+            home = (output / "index.html").read_text(encoding="utf-8")
+            experience = (output / "experience/index.html").read_text(encoding="utf-8")
+            self.assertIn('href="tel:+989394042214"', home)
+            self.assertIn('data-theme="dark"', home)
+            self.assertEqual(experience.count("<summary>"), 5)
+            self.assertLess(home.index("Luft &amp; Sons"), home.index("Self-employed"))

@@ -1,6 +1,6 @@
 # Mohamad Mahdi Reisi · Portfolio
 
-A static portfolio with Home, Education, Blog, and Awards pages. The publishing workflow builds the `redesign` branch for [mamadmr.github.io](https://mamadmr.github.io/).
+A static portfolio with Home, Education, Experience, Blog, and Awards pages. The publishing workflow builds the `redesign` branch for [mamadmr.github.io](https://mamadmr.github.io/).
 
 ## Publish a post
 

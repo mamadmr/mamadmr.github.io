@@ -53,6 +53,7 @@ def collect_posts():
 
 def build(output):
     profile = read_json(ROOT / "content" / "profile.json")
+    profile["work"].sort(key=lambda job: job["start"], reverse=True)
     posts = collect_posts()
 
     def render(path, template, title, section, **context):
@@ -68,6 +69,7 @@ def build(output):
     render("index.html", "home.html", profile["name"], "home")
     render("404.html", "404.html", "Page not found", "")
     render("education/index.html", "education.html", "Education", "education")
+    render("experience/index.html", "experience.html", "Experience", "experience")
     transcript = (ROOT / "content" / "transcript.md").read_text(encoding="utf-8")
     render("education/transcript/index.html", "transcript.html", "Transcript", "education",
            transcript=Markup(MARKDOWN(transcript)))

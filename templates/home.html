@@ -10,25 +10,30 @@
       <a href="{{ profile.github }}">GitHub <span aria-hidden="true">↗</span></a>
       <a href="{{ profile.linkedin }}">LinkedIn <span aria-hidden="true">↗</span></a>
     </div>
-    <a class="email" href="mailto:{{ profile.email }}">{{ profile.email }}</a>
+    <div class="contact">
+      <a href="mailto:{{ profile.email }}">{{ profile.email }}</a>
+      <a href="tel:{{ profile.phone }}">{{ profile.phone }}</a>
+    </div>
   </div>
   <figure class="portrait"><img src="/assets/portrait.jpg" alt="Mohamad Mahdi Reisi"></figure>
 </section>
 <section class="home-work" aria-labelledby="work-heading">
   <div class="section-heading">
     <h2 id="work-heading">Work experience</h2>
-    <span>2021 — present</span>
+    <a href="/experience/">Full experience <span aria-hidden="true">→</span></a>
   </div>
-  <div class="work-grid">
-    {% for role, organization, dates, description in profile.work %}
-    <article class="card">
-      <p class="meta">{{ dates }}</p>
-      <h3>{{ role }}</h3>
-      <p class="organization">{{ organization }}</p>
-      <p>{{ description }}</p>
-    </article>
+  <ul class="job-list">
+    {% for job in profile.work %}
+    <li class="job-row">
+      <div>
+        <h3>{{ job.role }}</h3>
+        <p class="organization">{{ job.organization }}</p>
+        <p class="job-description">{{ job.summary }}</p>
+      </div>
+      <p class="meta">{{ job.dates }}</p>
+    </li>
     {% endfor %}
-  </div>
+  </ul>
 </section>
 <section class="degree-card">
   <div><p class="eyebrow">2021–2026</p><h2>B.Sc. in Computer Engineering</h2><p>Isfahan University of Technology</p></div>
