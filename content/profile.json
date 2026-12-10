@@ -147,5 +147,14 @@
       "Robotics competition"
     ]
   ],
-  "phone": "+989394042214"
+  "phone": "+989394042214",
+  "ielts": {
+    "overall": "7.5",
+    "skills": {
+      "Listening": "8.0",
+      "Reading": "8.0",
+      "Writing": "6.5",
+      "Speaking": "6.5"
+    }
+  }
 }

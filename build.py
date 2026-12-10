@@ -1,10 +1,13 @@
 """Build the portfolio and its read-only posts for GitHub Pages."""
 import argparse
-from datetime import date
+from datetime import date, datetime, time, timezone
+from email.utils import format_datetime
+from itertools import groupby
 import json
 from pathlib import Path
 import re
 from shutil import copy2, copytree
+from xml.etree import ElementTree as ET
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 from markupsafe import Markup
@@ -68,13 +71,33 @@ def build(output):
     (output / ".nojekyll").touch()
     render("index.html", "home.html", profile["name"], "home")
     render("404.html", "404.html", "Page not found", "")
-    render("education/index.html", "education.html", "Education", "education")
+    transcript = Markup(MARKDOWN((ROOT / "content" / "transcript.md").read_text(encoding="utf-8")))
+    render("education/index.html", "education.html", "Education", "education", transcript=transcript)
     render("experience/index.html", "experience.html", "Experience", "experience")
-    transcript = (ROOT / "content" / "transcript.md").read_text(encoding="utf-8")
     render("education/transcript/index.html", "transcript.html", "Transcript", "education",
-           transcript=Markup(MARKDOWN(transcript)))
+           transcript=transcript)
     render("awards/index.html", "awards.html", "Awards", "awards")
-    render("blog/index.html", "blog.html", "Blog", "blog", posts=posts)
+    render("books/index.html", "books.html", "Books", "books",
+           books=read_json(ROOT / "content" / "books.json"))
+    archive = [(month, list(entries)) for month, entries in groupby(
+        posts, key=lambda post: post["date"].strftime("%B %Y"),
+    )]
+    render("blog/index.html", "blog.html", "Blog", "blog", archive=archive)
+    rss = ET.Element("rss", version="2.0")
+    channel = ET.SubElement(rss, "channel")
+    ET.SubElement(channel, "title").text = f"{profile['name']} · Blog"
+    ET.SubElement(channel, "link").text = "https://mamadmr.github.io/blog/"
+    ET.SubElement(channel, "description").text = "Technical notes and notebooks."
+    for post in posts:
+        item = ET.SubElement(channel, "item")
+        url = "https://mamadmr.github.io" + post["url"]
+        ET.SubElement(item, "title").text = post["title"]
+        ET.SubElement(item, "link").text = url
+        ET.SubElement(item, "guid").text = url
+        ET.SubElement(item, "description").text = post.get("summary", "")
+        published = datetime.combine(post["date"], time.min, tzinfo=timezone.utc)
+        ET.SubElement(item, "pubDate").text = format_datetime(published, usegmt=True)
+    ET.ElementTree(rss).write(output / "blog" / "feed.xml", encoding="utf-8", xml_declaration=True)
     exporter = HTMLExporter(
         template_name="basic", sanitize_html=True, exclude_input_prompt=True,
         exclude_output_prompt=True,

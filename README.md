@@ -1,18 +1,17 @@
 # Mohamad Mahdi Reisi · Portfolio
 
-A static portfolio with Home, Education, Experience, Blog, and Awards pages. The publishing workflow builds the `redesign` branch for [mamadmr.github.io](https://mamadmr.github.io/).
+A static portfolio with Home, Education, Experience, Blog, Books, and Awards pages. The publishing workflow builds the `redesign` branch for [mamadmr.github.io](https://mamadmr.github.io/).
 
 ## Publish a post
 
 1. Create a folder such as `blog/my-new-post/`. The folder name becomes the URL slug and accepts lowercase letters, digits, and hyphens.
-2. Add `post.json` with a title and an ISO date. Summary, tags, and a cover are optional.
+2. Add `post.json` with a title and an ISO date. A summary and cover image are optional. Posts without a cover use the default thumbnail.
 
    ```json
    {
      "title": "My new post",
      "date": "2026-12-10",
      "summary": "A short preview for the blog listing.",
-     "tags": ["Python", "Systems"],
      "cover": "images/cover.jpg",
      "cover_alt": "Description of the cover image"
    }
@@ -38,6 +37,10 @@ python -m http.server 8000 --directory _site
 Open [localhost:8000](http://localhost:8000/). The builder expects an empty output directory. For another preview, clear the generated `_site` directory or build and serve a fresh directory.
 
 Profile data lives in `content/profile.json`, with the transcript table in `content/transcript.md`. Page layouts are in `templates/` and the stylesheet is in `assets/site.css`.
+
+Add book entries to the `reading` or `read` array in `content/books.json`. Use `title` and `author`, with an optional `url` and `note`.
+
+The blog publishes an [RSS feed](https://mamadmr.github.io/blog/feed.xml) on every deployment. To offer email subscriptions, connect the feed to a service such as [follow.it](https://follow.it/features-and-pricing) and use the subscription link or form provided by that service.
 
 ## GitHub Pages setup
 

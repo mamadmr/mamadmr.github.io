@@ -2,5 +2,6 @@
   "title": "A small notebook",
   "date": "2026-12-09",
   "summary": "A short Python example showing how Markdown cells, code, and saved results appear on the blog.",
-  "tags": ["Python", "Jupyter"]
+  "cover": "cover.jpg",
+  "cover_alt": "Bars for the squares of one through four"
 }

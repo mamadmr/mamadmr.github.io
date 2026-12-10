@@ -17,6 +17,19 @@
   </div>
   <figure class="portrait"><img src="/assets/portrait.jpg" alt="Mohamad Mahdi Reisi"></figure>
 </section>
+<section class="languages" aria-labelledby="language-heading">
+  <div class="section-heading"><h2 id="language-heading">Languages</h2></div>
+  <div class="language-list">
+    <div><h3>English · IELTS {{ profile.ielts.overall }}</h3>
+      <dl class="language-scores">
+        {% for skill, score in profile.ielts.skills.items() %}
+        <div><dt>{{ skill }}</dt><dd>{{ score }}</dd></div>
+        {% endfor %}
+      </dl>
+    </div>
+    <div><h3>Persian</h3><p>Native</p></div>
+  </div>
+</section>
 <section class="home-work" aria-labelledby="work-heading">
   <div class="section-heading">
     <h2 id="work-heading">Work experience</h2>

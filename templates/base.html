@@ -7,6 +7,7 @@
   <title>{{ title }}{% if section != 'home' %} | {{ profile.name }}{% endif %}</title>
   <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="alternate" type="application/rss+xml" title="{{ profile.name }} · Blog" href="/blog/feed.xml">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -14,7 +15,7 @@
     <div class="shell topbar">
       <a class="brand" href="/">MM<span>R</span></a>
       <nav aria-label="Main navigation">
-        {% for slug, label, href in [('home', 'Home', '/'), ('education', 'Education', '/education/'), ('experience', 'Experience', '/experience/'), ('blog', 'Blog', '/blog/'), ('awards', 'Awards', '/awards/')] %}
+        {% for slug, label, href in [('home', 'Home', '/'), ('education', 'Education', '/education/'), ('experience', 'Experience', '/experience/'), ('blog', 'Blog', '/blog/'), ('books', 'Books', '/books/'), ('awards', 'Awards', '/awards/')] %}
         <a href="{{ href }}"{% if section == slug %} aria-current="{{ 'page' if title == label or slug == 'home' else 'location' }}"{% endif %}>{{ label }}</a>
         {% endfor %}
       </nav>

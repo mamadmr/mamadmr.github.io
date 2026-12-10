@@ -17,9 +17,10 @@ class PortfolioBuildTest(unittest.TestCase):
             for page, expected in {
                 "index.html": "Mohaymen ICT",
                 "experience/index.html": "<summary>",
-                "education/index.html": "Teaching assistantships",
+                "education/index.html": "Differential Equations",
                 "education/transcript/index.html": "Differential Equations",
                 "awards/index.html": "Dataweekend Challenge",
+                "books/index.html": "Currently reading",
                 "blog/index.html": "A small notebook",
                 "blog/publishing-notes/index.html": "<pre><code",
                 "blog/notebook-example/index.html": "Sum of squares: 30",
@@ -32,5 +33,10 @@ class PortfolioBuildTest(unittest.TestCase):
             experience = (output / "experience/index.html").read_text(encoding="utf-8")
             self.assertIn('href="tel:+989394042214"', home)
             self.assertIn('data-theme="dark"', home)
+            self.assertIn("IELTS 7.5", home)
             self.assertEqual(experience.count("<summary>"), 5)
             self.assertLess(home.index("Luft &amp; Sons"), home.index("Self-employed"))
+            blog = (output / "blog/index.html").read_text(encoding="utf-8")
+            self.assertIn('src="/blog/notebook-example/cover.jpg"', blog)
+            self.assertTrue((output / "blog/feed.xml").is_file())
+            self.assertNotIn('aria-label="Tags"', blog)

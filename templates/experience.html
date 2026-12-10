@@ -5,6 +5,7 @@
   {% for job in profile.work %}
   <details class="experience-item">
     <summary>
+      <span class="disclosure-arrow" aria-hidden="true"></span>
       <span class="job-heading"><strong>{{ job.role }}</strong><span>{{ job.organization }}</span></span>
       <span class="meta">{{ job.dates }}</span>
     </summary>

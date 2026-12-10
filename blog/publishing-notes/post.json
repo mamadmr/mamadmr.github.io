@@ -2,5 +2,6 @@
   "title": "Publishing notes",
   "date": "2026-12-10",
   "summary": "How to publish a Markdown post and keep its supporting files together.",
-  "tags": ["Publishing", "Markdown"]
+  "cover": "cover.jpg",
+  "cover_alt": "A page of notes inside a folder"
 }

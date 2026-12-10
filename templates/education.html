@@ -8,7 +8,6 @@
     <p>Isfahan University of Technology</p>
     <p class="meta">GPA 18.39/20 · Ranked 5th out of 90</p>
   </div>
-  <a class="button outline" href="/education/transcript/">View transcript <span aria-hidden="true">→</span></a>
 </section>
 <section aria-labelledby="teaching-heading">
   <div class="section-heading"><h2 id="teaching-heading">Teaching assistantships</h2></div>
@@ -20,5 +19,9 @@
     </article>
     {% endfor %}
   </div>
+</section>
+<section class="transcript-section" aria-labelledby="transcript-heading">
+  <div class="section-heading"><h2 id="transcript-heading">Transcript</h2></div>
+  {% include "transcript-content.html" %}
 </section>
 {% endblock %}

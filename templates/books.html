@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-heading"><h1>Books<span>.</span></h1></header>
+{% for status, label in [('reading', 'Currently reading'), ('read', 'Finished')] %}
+<section class="books-section" aria-labelledby="books-{{ status }}">
+  <div class="section-heading"><h2 id="books-{{ status }}">{{ label }}</h2></div>
+  {% if books[status] %}
+  <ul class="job-list">
+    {% for book in books[status] %}
+    <li class="job-row">
+      <div>
+        <h3>{% if book.url %}<a href="{{ book.url }}">{{ book.title }}</a>{% else %}{{ book.title }}{% endif %}</h3>
+        <p>{{ book.author }}</p>
+        {% if book.note %}<p class="job-description">{{ book.note }}</p>{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}<p class="empty-books">No books listed yet.</p>{% endif %}
+</section>
+{% endfor %}
+{% endblock %}
