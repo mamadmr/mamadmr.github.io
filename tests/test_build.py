@@ -37,6 +37,8 @@ class PortfolioBuildTest(unittest.TestCase):
             self.assertIn('href="tel:+989394042214"', home)
             self.assertIn('href="/assets/Mohamad_Mahdi_Reisi_CV.pdf" download', home)
             self.assertTrue((output / "assets/Mohamad_Mahdi_Reisi_CV.pdf").is_file())
+            self.assertIn('src="/assets/analytics.js"', home)
+            self.assertTrue((output / "assets/analytics.js").is_file())
             self.assertFalse(any("ielts" in path.name.lower() for path in output.rglob("*.pdf")))
             self.assertIn('data-theme="dark"', home)
             self.assertIn("IELTS 7.5", home)
@@ -60,5 +62,6 @@ class PortfolioBuildTest(unittest.TestCase):
             self.assertIn('href="https://github.com/mamadmr/Cloud-Assignment"', education)
             for slug in ("publishing-notes", "notebook-example"):
                 post = (output / "blog" / slug / "index.html").read_text(encoding="utf-8")
-                self.assertIn(f"https://hits.sh/mamadmr.github.io/blog/{slug}.svg", post)
+                self.assertIn('src="/assets/analytics.js"', post)
+                self.assertNotIn("Page view counter", post)
             self.assertNotIn('aria-label="Tags"', blog)

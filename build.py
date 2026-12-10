@@ -110,8 +110,7 @@ def build(output):
         else:
             body = MARKDOWN(source.read_text(encoding="utf-8-sig"))
         render(f"{relative_url}/index.html", "post.html", post["title"], "blog",
-               post=post, body=Markup(body),
-               counter_url=f"https://hits.sh/mamadmr.github.io/{relative_url}.svg")
+               post=post, body=Markup(body))
 
 
 if __name__ == "__main__":

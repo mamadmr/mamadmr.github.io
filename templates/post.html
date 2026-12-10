@@ -9,9 +9,5 @@
     <a class="source" href="{{ post.source.name }}" download>Download {{ 'notebook' if post.kind == 'Notebook' else 'Markdown' }} ↓</a>
   </header>
   <div class="prose">{{ body }}</div>
-  <footer class="post-footer">
-    <img src="{{ counter_url }}?label=Views&amp;style=flat-square&amp;color=444444&amp;labelColor=252526"
-         alt="Page view counter" height="20" referrerpolicy="no-referrer">
-  </footer>
 </article>
 {% endblock %}

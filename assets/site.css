@@ -134,7 +134,6 @@ nav a[aria-current] { color: var(--accent); text-decoration: underline; }
 .language-scores dd { margin: 0; font-weight: 700; }
 .article { max-width: 790px; margin-inline: auto; }
 .article h1 { font-size: clamp(3rem, 8vw, 6rem); }
-.post-footer { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 1rem; }
 .prose { overflow-wrap: anywhere; }
 .prose p, .prose ul, .prose ol, .prose pre, .prose table { margin: 0 0 1rem; }
 .prose h2, .prose h3 { margin: 1.65rem 0 .65rem; }

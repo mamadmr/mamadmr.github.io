@@ -40,7 +40,9 @@ Profile data lives in `content/profile.json`, with the transcript table in `cont
 
 Each teaching assistantship has a Markdown write-up in `content/teaching/`. The `slug` in `content/profile.json` matches the Markdown filename. Add descriptions, lists, and GitHub links directly in the write-up.
 
-Each published blog post uses [Hits](https://hits.sh/about/) for its own page-view count. The counter starts when the badge is first loaded and uses the post URL as its key.
+## Website traffic
+
+[View website traffic on Hits](https://hits.sh/mamadmr.github.io/portfolio-total/). The total combines page loads across the published site, including repeat visits. It starts with this counter and excludes local previews.
 
 Add recommendations to the list in `content/books.json`. Each entry has a `title` and `author`, with an optional `url` and `note`. For an image, put the file in `assets/books/` and set `cover`, `cover_alt`, `cover_width`, and `cover_height`.
 
