@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-heading">
+  <a class="back" href="/education/">← Education</a>
+  <h1>Transcript<span>.</span></h1>
+  <p>Passed courses for the B.Sc. in Computer Engineering at Isfahan University of Technology. Grades are shown on a 0–20 scale.</p>
+  <a class="source" href="/assets/transcript.pdf" download>Download transcript PDF ↓</a>
+</header>
+<div class="prose table-scroll" tabindex="0" role="region" aria-label="Course grades">{{ transcript }}</div>
+{% endblock %}

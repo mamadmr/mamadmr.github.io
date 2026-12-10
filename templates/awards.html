@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-heading"><h1>Awards<span>.</span></h1></header>
+<ul class="award-list">
+  {% for title, result, detail in profile.awards %}
+  <li><div><h2>{{ title }}</h2><p>{{ detail }}</p></div><strong>{{ result }}</strong></li>
+  {% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,123 @@
+{
+  "name": "Mohamad Mahdi Reisi",
+  "email": "reisi.mhdmdi@gmail.com",
+  "github": "https://github.com/mamadmr",
+  "linkedin": "https://www.linkedin.com/in/reisi-mhdmdi/",
+  "work": [
+    [
+      "MLOps / Model Deployment Engineer",
+      "Mohaymen ICT",
+      "Jun 2026 – Present",
+      "I deploy and serve production AI models, build training-to-deployment pipelines for automatic speech recognition, and develop batch inference on Kubernetes."
+    ],
+    [
+      "Perception Model Engineer",
+      "Software Motion",
+      "Aug 2025 – Present",
+      "I research and implement perception models for advanced driver assistance using ROS 2, C++, and ONNX, and evaluate them on automotive hardware."
+    ],
+    [
+      "VPN Infrastructure Manager",
+      "Self-employed",
+      "Dec 2021 – Jan 2026",
+      "I developed a UDP tunneling protocol and operated network infrastructure supporting up to 500 concurrent devices."
+    ],
+    [
+      "Software Developer",
+      "Luft & Sons",
+      "Mar – Jun 2025",
+      "I built GPS-based perimeter estimation and graph-based drainage layout tools and exposed them through Django REST APIs."
+    ],
+    [
+      "Machine Learning Engineer",
+      "PayamPardaz",
+      "Jul 2024 – Feb 2025",
+      "I built a retrieval-augmented chatbot with LLaMA 3 and Milvus, alongside backend APIs in FastAPI and Flask."
+    ]
+  ],
+  "teaching": [
+    [
+      "Linear Algebra",
+      "Feb 2023 – Sep 2025",
+      "Guided students through linear algebra and its implementation in Python. Designed and graded theory assignments.",
+      "Ramin Javadi and Bijan Taeri"
+    ],
+    [
+      "Cloud Computing",
+      "Feb – Jul 2025",
+      "Designed a hands-on course project using Docker and a microservices architecture.",
+      "Zeinab Zali"
+    ],
+    [
+      "Operating Systems",
+      "Sep 2024 – Jan 2025",
+      "Delivered supplementary lectures on operating system concepts and systems programming. Graded assignments and gave feedback.",
+      "Mohammad Reza Heidarpour"
+    ],
+    [
+      "Algorithm Design and Analysis",
+      "Sep 2023 – Jul 2024",
+      "Helped students implement and debug algorithms, analyze their complexity, and work through challenging assignments.",
+      "Hossein Falsafain and Zeinab Maleki"
+    ],
+    [
+      "Computer Networks",
+      "Jan – Jun 2024",
+      "Designed and evaluated assignments on network protocols and practical implementation.",
+      "Mohammad Reza Heidarpour"
+    ],
+    [
+      "Basic Programming",
+      "Sep 2021 – Apr 2022",
+      "Created practice problems, taught Python and C/C++, and reviewed student code.",
+      "Mohammadali Khosravifard"
+    ]
+  ],
+  "awards": [
+    [
+      "ICPC Asia Tehran Regional",
+      "9th · 2025",
+      "International Collegiate Programming Contest"
+    ],
+    [
+      "ICPC Asia Tehran Regional",
+      "9th · 2024",
+      "International Collegiate Programming Contest"
+    ],
+    [
+      "ICPC Asia Tehran Regional",
+      "11th · 2023",
+      "International Collegiate Programming Contest"
+    ],
+    [
+      "ICPC Asia Tehran Regional",
+      "10th · 2022",
+      "International Collegiate Programming Contest"
+    ],
+    [
+      "Dataweekend Challenge",
+      "1st place",
+      "Fraud detection in financial transactions"
+    ],
+    [
+      "Mathhouse Python Programming Contest",
+      "2nd place",
+      "4th edition · Math House of Isfahan"
+    ],
+    [
+      "Mathhouse Python Programming Contest",
+      "1st place",
+      "3rd edition · Math House of Isfahan"
+    ],
+    [
+      "University of Isfahan Programming Contest",
+      "2nd place",
+      "4th edition · University of Isfahan"
+    ],
+    [
+      "Robot Navigation League",
+      "1st place",
+      "Robotics competition"
+    ]
+  ]
+}

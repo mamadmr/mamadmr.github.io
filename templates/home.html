@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div>
+    <p class="eyebrow">Computer Engineer · ML Systems</p>
+    <h1>Mohamad Mahdi<br>Reisi<span>.</span></h1>
+    <p class="intro">I build machine learning systems, from perception models for driver assistance to production inference pipelines. I graduated in Computer Engineering from Isfahan University of Technology.</p>
+    <div class="actions">
+      <a class="button" href="mailto:{{ profile.email }}">Email me <span aria-hidden="true">↗</span></a>
+      <a href="{{ profile.github }}">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="{{ profile.linkedin }}">LinkedIn <span aria-hidden="true">↗</span></a>
+    </div>
+    <a class="email" href="mailto:{{ profile.email }}">{{ profile.email }}</a>
+  </div>
+  <figure class="portrait"><img src="/assets/portrait.jpg" alt="Mohamad Mahdi Reisi"></figure>
+</section>
+<section class="home-work" aria-labelledby="work-heading">
+  <div class="section-heading">
+    <h2 id="work-heading">Work experience</h2>
+    <span>2021 — present</span>
+  </div>
+  <div class="work-grid">
+    {% for role, organization, dates, description in profile.work %}
+    <article class="card">
+      <p class="meta">{{ dates }}</p>
+      <h3>{{ role }}</h3>
+      <p class="organization">{{ organization }}</p>
+      <p>{{ description }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+<section class="degree-card">
+  <div><p class="eyebrow">2021–2026</p><h2>B.Sc. in Computer Engineering</h2><p>Isfahan University of Technology</p></div>
+  <a class="button outline" href="/education/">View education <span aria-hidden="true">→</span></a>
+</section>
+{% endblock %}

@@ -1,0 +1,3 @@
+Set the post title and date.
+Check relative links to images and downloads.
+Commit the post folder and push the publishing branch.

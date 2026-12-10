@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="page-heading"><h1>Education<span>.</span></h1></header>
+<section class="degree-card">
+  <div>
+    <p class="eyebrow">2021–2026</p>
+    <h2>B.Sc. in Computer Engineering</h2>
+    <p>Isfahan University of Technology</p>
+    <p class="meta">GPA 18.39/20 · Ranked 5th out of 90</p>
+  </div>
+  <a class="button outline" href="/education/transcript/">View transcript <span aria-hidden="true">→</span></a>
+</section>
+<section aria-labelledby="teaching-heading">
+  <div class="section-heading"><h2 id="teaching-heading">Teaching assistantships</h2></div>
+  <div class="work-grid">
+    {% for course, dates, description, supervisors in profile.teaching %}
+    <article class="card">
+      <p class="meta">{{ dates }}</p><h3>{{ course }}</h3><p>{{ description }}</p>
+      <p class="meta">Supervised by {{ supervisors }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

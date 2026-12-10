@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio and technical notes by {{ profile.name }}.">
+  <title>{{ title }}{% if section != 'home' %} | {{ profile.name }}{% endif %}</title>
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="shell topbar">
+      <a class="brand" href="/">MM<span>R</span></a>
+      <nav aria-label="Main navigation">
+        {% for slug, label, href in [('home', 'Home', '/'), ('education', 'Education', '/education/'), ('blog', 'Blog', '/blog/'), ('awards', 'Awards', '/awards/')] %}
+        <a href="{{ href }}"{% if section == slug %} aria-current="{{ 'page' if title == label or slug == 'home' else 'location' }}"{% endif %}>{{ label }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="shell footer">
+    <span>{{ profile.name }}</span>
+    <div><a href="{{ profile.github }}">GitHub</a><a href="{{ profile.linkedin }}">LinkedIn</a></div>
+  </footer>
+</body>
+</html>

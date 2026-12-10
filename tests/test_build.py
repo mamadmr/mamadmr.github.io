@@ -1,0 +1,29 @@
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+
+
+class PortfolioBuildTest(unittest.TestCase):
+    def test_build_publishes_all_pages_and_both_post_formats(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "site"
+            build = subprocess.run(
+                [sys.executable, "build.py", str(output)],
+                capture_output=True, text=True, encoding="utf-8",
+            )
+            self.assertEqual(build.returncode, 0, build.stderr)
+            for page, expected in {
+                "index.html": "Mohaymen ICT",
+                "education/index.html": "Teaching assistantships",
+                "education/transcript/index.html": "Differential Equations",
+                "awards/index.html": "Dataweekend Challenge",
+                "blog/index.html": "A small notebook",
+                "blog/publishing-notes/index.html": "<pre><code",
+                "blog/notebook-example/index.html": "Sum of squares: 30",
+            }.items():
+                with self.subTest(page=page):
+                    self.assertIn(expected, (output / page).read_text(encoding="utf-8"))
+            self.assertTrue((output / "blog/publishing-notes/checklist.txt").is_file())
+            self.assertTrue((output / "blog/notebook-example/post.ipynb").is_file())

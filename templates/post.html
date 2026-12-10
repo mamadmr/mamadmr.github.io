@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<article class="article">
+  <header class="page-heading">
+    <a class="back" href="/blog/">← Blog</a>
+    <p class="meta"><time datetime="{{ post.date.isoformat() }}">{{ post.date.strftime('%b %d, %Y') }}</time> · {{ post.kind }}</p>
+    <h1>{{ post.title }}<span>.</span></h1>
+    {% if post.summary %}<p>{{ post.summary }}</p>{% endif %}
+    <a class="source" href="{{ post.source.name }}" download>Download {{ 'notebook' if post.kind == 'Notebook' else 'Markdown' }} ↓</a>
+  </header>
+  <div class="prose">{{ body }}</div>
+</article>
+{% endblock %}
