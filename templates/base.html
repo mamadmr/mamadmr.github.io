@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portfolio and technical notes by {{ profile.name }}.">
   <title>{{ title }}{% if section != 'home' %} | {{ profile.name }}{% endif %}</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/site.css">
 </head>
@@ -15,7 +16,7 @@
       <a class="brand" href="/">MM<span>R</span></a>
       <nav aria-label="Main navigation">
         {% for slug, label, href in [('home', 'Home', '/'), ('education', 'Education', '/education/'), ('experience', 'Experience', '/experience/'), ('blog', 'Blog', '/blog/'), ('books', 'Books', '/books/'), ('awards', 'Awards', '/awards/')] %}
-        <a href="{{ href }}"{% if section == slug %} aria-current="{{ 'page' if title == label or slug == 'home' else 'location' }}"{% endif %}>{{ label }}</a>
+        <a href="{{ href }}"{% if section == slug %} aria-current="{{ nav_current }}"{% endif %}>{{ label }}</a>
         {% endfor %}
       </nav>
       <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="true" hidden>
@@ -23,12 +24,12 @@
       </button>
     </div>
   </header>
-  <main class="shell" id="main">
+  <main class="shell" id="main" tabindex="-1">
     {% block content %}{% endblock %}
   </main>
   <footer class="shell footer">
     <span>{{ profile.name }}</span>
-    <div><a href="{{ profile.github }}">GitHub</a><a href="{{ profile.linkedin }}">LinkedIn</a></div>
+    <div><a class="icon-link icon-github" href="{{ profile.github }}">GitHub</a><a class="icon-link icon-linkedin" href="{{ profile.linkedin }}">LinkedIn</a></div>
   </footer>
 </body>
 </html>

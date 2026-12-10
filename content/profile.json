@@ -1,11 +1,13 @@
 {
   "name": "Mohamad Mahdi Reisi",
+  "email": "reisi.mhdmdi@gmail.com",
   "github": "https://github.com/mamadmr",
   "linkedin": "https://www.linkedin.com/in/reisi-mhdmdi/",
   "work": [
     {
       "role": "MLOps / Model Deployment Engineer",
       "organization": "Mohaymen ICT",
+      "featured": true,
       "start": "2026-06",
       "dates": "Jun 2026 – Present",
       "summary": "I deploy and serve production AI models, build training-to-deployment pipelines for automatic speech recognition, and develop batch inference on Kubernetes.",
@@ -18,6 +20,7 @@
     {
       "role": "Perception Model Engineer",
       "organization": "Software Motion",
+      "featured": true,
       "start": "2025-08",
       "dates": "Aug 2025 – Present",
       "summary": "I research and implement perception models for advanced driver assistance using ROS 2, C++, and ONNX, and evaluate them on automotive hardware.",

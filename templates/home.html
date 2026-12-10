@@ -6,21 +6,22 @@
     <h1>Mohamad Mahdi<br>Reisi<span>.</span></h1>
     <p class="intro">I build machine learning systems, from perception models for driver assistance to production inference pipelines. I graduated in Computer Engineering from Isfahan University of Technology.</p>
     <div class="actions">
-      <a class="button" href="tel:{{ profile.phone }}">{{ profile.phone }}</a>
-      <a href="{{ profile.github }}">GitHub <span aria-hidden="true">↗</span></a>
-      <a href="{{ profile.linkedin }}">LinkedIn <span aria-hidden="true">↗</span></a>
+      <a class="icon-link icon-phone" href="tel:{{ profile.phone }}">{{ profile.phone }}</a>
+      <a class="icon-link icon-mail" href="mailto:{{ profile.email }}">{{ profile.email }}</a>
+      <a class="icon-link icon-github" href="{{ profile.github }}">GitHub</a>
+      <a class="icon-link icon-linkedin" href="{{ profile.linkedin }}">LinkedIn</a>
     </div>
   </div>
   <figure class="portrait"><img src="/assets/portrait.jpg" alt="Mohamad Mahdi Reisi"></figure>
 </section>
 <section class="home-work" aria-labelledby="work-heading">
   <div class="section-heading">
-    <h2 id="work-heading">Work experience</h2>
+    <h2 id="work-heading">Recent work experience</h2>
     <a href="/experience/">Full experience <span aria-hidden="true">→</span></a>
   </div>
-  <ul class="job-list">
-    {% for job in profile.work %}
-    <li class="job-row">
+  <ul class="recent-jobs">
+    {% for job in profile.work if job.featured %}
+    <li class="recent-job">
       <div>
         <h3>{{ job.role }}</h3>
         <p class="organization">{{ job.organization }}</p>

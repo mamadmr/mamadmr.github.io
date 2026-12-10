@@ -64,7 +64,9 @@ def build(output):
         target = output / path
         target.parent.mkdir(parents=True, exist_ok=True)
         page = TEMPLATES.get_template(template).render(
-            title=title, section=section, profile=profile, **context,
+            title=title, section=section, profile=profile,
+            nav_current="page" if target.parent == output / section or section == "home" else "location",
+            **context,
         )
         target.write_text(page, encoding="utf-8")
 

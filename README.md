@@ -42,7 +42,7 @@ Each teaching assistantship has a Markdown write-up in `content/teaching/`. The 
 
 Each published blog post uses [Hits](https://hits.sh/about/) for its own page-view count. The counter starts when the badge is first loaded and uses the post URL as its key.
 
-Add book entries to the `reading` or `read` array in `content/books.json`. Use `title` and `author`, with an optional `url` and `note`.
+Add recommendations to the list in `content/books.json`. Each entry has a `title` and `author`, with an optional `url` and `note`.
 
 ## GitHub Pages setup
 

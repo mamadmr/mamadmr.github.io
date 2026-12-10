@@ -23,7 +23,7 @@ class PortfolioBuildTest(unittest.TestCase):
                 "education/index.html": "Differential Equations",
                 "education/transcript/index.html": "Differential Equations",
                 "awards/index.html": "Dataweekend Challenge",
-                "books/index.html": "Currently reading",
+                "books/index.html": "No recommendations yet.",
                 "blog/index.html": "A small notebook",
                 "blog/publishing-notes/index.html": "<pre><code",
                 "blog/notebook-example/index.html": "Sum of squares: 30",
@@ -38,11 +38,15 @@ class PortfolioBuildTest(unittest.TestCase):
             self.assertIn('data-theme="dark"', home)
             self.assertIn("IELTS 7.5", home)
             self.assertEqual(experience.count("<summary>"), 5)
-            self.assertLess(home.index("Luft &amp; Sons"), home.index("Self-employed"))
+            self.assertIn("Recent work experience", home)
+            self.assertIn("Software Motion", home)
+            self.assertEqual(home.count('class="recent-job"'), 2)
+            self.assertNotIn("Luft &amp; Sons", home)
+            self.assertIn("Luft &amp; Sons", experience)
             blog = (output / "blog/index.html").read_text(encoding="utf-8")
             self.assertIn('src="/blog/notebook-example/cover.jpg"', blog)
             self.assertFalse((output / "blog/feed.xml").exists())
-            self.assertNotIn("mailto:", home)
+            self.assertIn('href="mailto:reisi.mhdmdi@gmail.com"', home)
             self.assertGreater(home.index('id="language-heading"'), home.index('class="degree-card"'))
             education = (output / "education/index.html").read_text(encoding="utf-8")
             self.assertEqual(education.count('class="teaching-row"'), 6)
