@@ -23,7 +23,7 @@ class PortfolioBuildTest(unittest.TestCase):
                 "education/index.html": "Differential Equations",
                 "education/transcript/index.html": "Differential Equations",
                 "awards/index.html": "Dataweekend Challenge",
-                "books/index.html": "No recommendations yet.",
+                "books/index.html": "The Principles of Diffusion Models",
                 "blog/index.html": "A small notebook",
                 "blog/publishing-notes/index.html": "<pre><code",
                 "blog/notebook-example/index.html": "Sum of squares: 30",
@@ -40,6 +40,10 @@ class PortfolioBuildTest(unittest.TestCase):
             self.assertEqual(experience.count("<summary>"), 5)
             self.assertIn("Recent work experience", home)
             self.assertIn("Software Motion", home)
+            self.assertIn("GPA 18.39/20", home)
+            for dates in ("Jun 2026 – Dec 2026", "Aug 2025 – Dec 2026"):
+                self.assertIn(dates, home)
+                self.assertIn(dates, experience)
             self.assertEqual(home.count('class="recent-job"'), 2)
             self.assertNotIn("Luft &amp; Sons", home)
             self.assertIn("Luft &amp; Sons", experience)

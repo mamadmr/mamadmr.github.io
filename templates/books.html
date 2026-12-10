@@ -4,10 +4,15 @@
 {% if books %}
 <ul class="book-list">
   {% for book in books %}
-  <li>
-    <h2>{% if book.url %}<a href="{{ book.url }}">{{ book.title }}</a>{% else %}{{ book.title }}{% endif %}</h2>
-    <p>{{ book.author }}</p>
-    {% if book.note %}<p class="book-note">{{ book.note }}</p>{% endif %}
+  <li class="book-entry">
+    {% if book.cover %}
+    <img class="book-cover" src="{{ book.cover }}" alt="{{ book.cover_alt }}" width="{{ book.cover_width }}" height="{{ book.cover_height }}">
+    {% endif %}
+    <div>
+      <h2>{% if book.url %}<a href="{{ book.url }}">{{ book.title }}</a>{% else %}{{ book.title }}{% endif %}</h2>
+      <p class="book-author">{{ book.author }}</p>
+      {% if book.note %}<p class="book-note">{{ book.note }}</p>{% endif %}
+    </div>
   </li>
   {% endfor %}
 </ul>

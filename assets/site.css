@@ -86,9 +86,13 @@ nav a[aria-current] { color: var(--accent); text-decoration: underline; }
 .recent-job { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .45rem 1.5rem; }
 .job-description { max-width: 68ch; margin-top: .35rem; color: var(--muted); }
 .book-list li { overflow-wrap: anywhere; }
+.book-entry { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 1.15rem; }
+.book-entry > div { flex: 1 1 15rem; }
+.book-cover { width: clamp(105px, 16vw, 155px); height: auto; border: 1px solid var(--line); border-radius: .2rem; }
 .book-list h2 { font-size: 1.2rem; }
 .book-list p { margin-top: .3rem; }
-.book-note { color: var(--muted); }
+.book-author, .book-note { color: var(--muted); }
+.book-list .book-note { margin-top: .65rem; }
 .experience-list { display: grid; gap: .75rem; }
 .experience-item { border: 1px solid var(--line); background: var(--surface); }
 .experience-item summary { display: grid; grid-template-columns: 1rem minmax(0, 1fr) auto; align-items: center; gap: .35rem 1rem; padding: 1rem 1.25rem; cursor: pointer; }

@@ -1,5 +1,6 @@
 {
   "name": "Mohamad Mahdi Reisi",
+  "degree_result": "GPA 18.39/20 · Ranked 5th out of 90",
   "email": "reisi.mhdmdi@gmail.com",
   "github": "https://github.com/mamadmr",
   "linkedin": "https://www.linkedin.com/in/reisi-mhdmdi/",
@@ -9,12 +10,12 @@
       "organization": "Mohaymen ICT",
       "featured": true,
       "start": "2026-06",
-      "dates": "Jun 2026 – Present",
-      "summary": "I deploy and serve production AI models, build training-to-deployment pipelines for automatic speech recognition, and develop batch inference on Kubernetes.",
+      "dates": "Jun 2026 – Dec 2026",
+      "summary": "I deployed and served production AI models, built training-to-deployment pipelines for automatic speech recognition, and developed batch inference on Kubernetes.",
       "details": [
-        "Deploy production AI models with Kubernetes, KServe, Triton Inference Server, vLLM, and MLflow.",
+        "Deployed production AI models with Kubernetes, KServe, Triton Inference Server, vLLM, and MLflow.",
         "Built automated training-to-deployment pipelines for automatic speech recognition models based on Meta SeamlessM4T and NVIDIA NeMo.",
-        "Develop batch inference pipelines for lakehouse datasets and real-time model serving for a social media platform."
+        "Developed batch inference pipelines for lakehouse datasets and real-time model serving for a social media platform."
       ]
     },
     {
@@ -22,11 +23,11 @@
       "organization": "Software Motion",
       "featured": true,
       "start": "2025-08",
-      "dates": "Aug 2025 – Present",
-      "summary": "I research and implement perception models for advanced driver assistance using ROS 2, C++, and ONNX, and evaluate them on automotive hardware.",
+      "dates": "Aug 2025 – Dec 2026",
+      "summary": "I researched and implemented perception models for advanced driver assistance using ROS 2, C++, and ONNX, and evaluated them on automotive hardware.",
       "details": [
-        "Evaluate camera and LiDAR perception methods and compare model architectures on Huawei MDC 610 hardware.",
-        "Implement models including BEVFusion, FCOS3D, DETR, YOLOX, and CondLaneNet in ROS 2, C++, and ONNX pipelines.",
+        "Evaluated camera and LiDAR perception methods and compared model architectures on Huawei MDC 610 hardware.",
+        "Implemented models including BEVFusion, FCOS3D, DETR, YOLOX, and CondLaneNet in ROS 2, C++, and ONNX pipelines.",
         "Improved point-cloud clustering for pole detection in noisy port environments and implemented ground and ego-vehicle clearance filtering."
       ]
     },

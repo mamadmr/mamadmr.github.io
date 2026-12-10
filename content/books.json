@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "title": "But How Do It Know? – The Basic Principles of Computers for Everyone",
+    "author": "J. Clark Scott",
+    "url": "https://books.google.com/books?id=-XGAPeVhRs4C&printsec=frontcover",
+    "cover": "/assets/books/but-how-do-it-know.jpg",
+    "cover_alt": "Cover of But How Do It Know?",
+    "cover_width": 128,
+    "cover_height": 192,
+    "note": "This book got me interested in computer hardware more than anything else I read. It motivated me to go deeper in my computer architecture course and take FPGA and its lab as electives. It gave me a foundation that helped me understand the rest of my computer engineering degree."
+  },
+  {
+    "title": "The Principles of Diffusion Models",
+    "author": "Chieh-Hsin Lai, Yang Song, Dongjun Kim, Yuki Mitsufuji, and Stefano Ermon",
+    "url": "https://arxiv.org/pdf/2510.21890",
+    "cover": "/assets/books/the-principles-of-diffusion-models.jpg",
+    "cover_alt": "First page of The Principles of Diffusion Models",
+    "cover_width": 392,
+    "cover_height": 560,
+    "note": "I’m still reading this book, and it’s already one of the best I’ve come across. It builds an intuitive understanding of diffusion models and shows how the ideas fit together. I started it because I wanted to understand the action component of vision-language-action models and work on it myself."
+  }
+]
